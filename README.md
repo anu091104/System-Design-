@@ -27,10 +27,10 @@ Each topic pairs a short explanation with a **runnable C++ implementation**, so 
 
 | # | Concept | File | Status |
 |:-:|---------|------|:------:|
-| 1 | Abstraction | [`abstraction.cpp`](abstraction.cpp) | 🟡 |
-| 2 | Encapsulation | [`encapsulation.cpp`](encapsulation.cpp) | 🟡 |
-| 3 | Inheritance | — | ⬜ |
-| 4 | Polymorphism | — | ⬜ |
+| 1 | Abstraction | [`abstraction.cpp`](abstraction.cpp) | ✅ |
+| 2 | Encapsulation | [`encapsulation.cpp`](encapsulation.cpp) | ✅ |
+| 3 | Inheritance | [`inheritance.cpp`](inheritance.cpp) | ✅ |
+| 4 | Polymorphism (Dynamic) | [`dynamicpolymorphism.cpp`](dynamicpolymorphism.cpp) | ✅ |
 
 ### 2. Design Principles
 
@@ -76,12 +76,13 @@ Each topic pairs a short explanation with a **runnable C++ implementation**, so 
 
 ## 📂 Repository Structure
 
-```
 System-Design-/
-├── abstraction.cpp      # Hiding implementation details behind interfaces
-├── encapsulation.cpp    # Bundling data with methods and controlling access
+├── abstraction.cpp            # Hiding implementation details behind interfaces
+├── encapsulation.cpp          # Bundling data with methods and controlling access
+├── inheritance.cpp            # Reusing and extending behaviour through base classes
+├── dynamicpolymorphism.cpp    # Runtime method dispatch using virtual functions
+├── .gitignore
 └── README.md
-```
 
 As the repository grows, topics will be organised into folders:
 
